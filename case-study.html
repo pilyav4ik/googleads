@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кейс REWE: Масштабирование Google Ads и Meta Ads — Специалист по контекстной рекламе</title>
+  <meta name="description" content="Разбор кейса REWE: перестройка структуры кампаний, внедрение Smart Bidding и сквозной аналитики для роста окупаемости до +300% ROAS.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="case-detail-page">
+
+  <!-- Floating Pill Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="На главную">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+            <path d="M12 12 2.1 12.5"></path>
+            <path d="m16 8-4 4"></path>
+          </svg>
+        </span>
+        <span class="brand-name">adsvision</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Основное меню">
+        <ul class="nav-list">
+          <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+          <li><a href="portfolio.html" class="nav-link" style="color: var(--color-text-primary); font-weight: 700;">Кейсы</a></li>
+          <li><a href="index.html#approach" class="nav-link">Подход</a></li>
+          <li><a href="index.html#experience" class="nav-link">Опыт</a></li>
+          <li><a href="index.html#contact" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header CTA -->
+      <div class="header-actions">
+        <button type="button" class="btn-primary-pill btn-open-modal" data-modal="contact-modal">Обсудить проект</button>
+        <button type="button" class="mobile-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <nav aria-label="Мобильное меню">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html#services" class="mobile-nav-link">Услуги</a></li>
+          <li><a href="portfolio.html" class="mobile-nav-link">Кейсы</a></li>
+          <li><a href="index.html#approach" class="mobile-nav-link">Подход</a></li>
+          <li><a href="index.html#experience" class="mobile-nav-link">Опыт</a></li>
+          <li><a href="index.html#contact" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+          <button type="button" class="btn-primary-pill btn-full btn-open-modal" data-modal="contact-modal">Обсудить проект</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Case Detail Container -->
+    <article class="case-article">
+      
+      <!-- Breadcrumb Nav -->
+      <div class="container case-breadcrumb-container">
+        <a href="index.html" class="case-back-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span>Назад ко всем кейсам</span>
+        </a>
+      </div>
+
+      <!-- Top Big Visual Banner (Matching Screenshot Hero Media) -->
+      <div class="container case-hero-banner-wrap">
+        <div class="case-hero-banner hero-media-frame">
+          <img 
+            src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1920&q=80" 
+            alt="Кейс REWE розничный ритейл и e-commerce" 
+            class="case-hero-banner-img hero-media-img"
+          >
+          <div class="case-hero-overlay"></div>
+          <div class="case-hero-mockup-badge hero-center-badge">
+            <span class="badge-rewe-lg badge-text">REWE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Header: Title, Tags & Specialist Profile Bar -->
+      <div class="container case-header-section">
+        <div class="case-header-grid">
+          
+          <div class="case-header-left">
+            <!-- Brand Badge -->
+            <div class="case-brand-mark">
+              <span class="rewe-brand-tag">REWE</span>
+            </div>
+
+            <h1 class="case-page-title">
+              REWE: Масштабирование омниканального performance-трафика
+            </h1>
+
+            <!-- Tags -->
+            <div class="case-tags-flex">
+              <span class="case-pill-tag">Google Ads</span>
+              <span class="case-pill-tag">Meta Ads</span>
+              <span class="case-pill-tag">Smart Bidding</span>
+              <span class="case-pill-tag">Веб-аналитика GA4</span>
+            </div>
+          </div>
+
+          <!-- Specialist Info Card (Matching Screenshot) -->
+          <div class="case-specialist-card">
+            <div class="specialist-avatar-wrap">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&h=140&q=80" alt="Специалист по рекламе" class="specialist-photo">
+            </div>
+            <div class="specialist-text">
+              <span class="specialist-name">Александр Новак</span>
+              <span class="specialist-role">Lead Performance Specialist</span>
+            </div>
+            <button type="button" class="btn-primary-pill specialist-cta btn-open-modal" data-modal="contact-modal">
+              Обсудить задачу
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Section 1: Ausgangslage & Bedarf (Исходная ситуация и задачи) -->
+      <section class="case-content-section" aria-label="Исходная ситуация">
+        <div class="container case-narrow-container">
+          <h2 class="case-section-h2">Исходная ситуация и задачи</h2>
+          <div class="case-prose">
+            <p>
+              До начала совместной работы рекламные кампании управлялись разрозненно: поисковые объявления дублировали запросы, бюджет распылялся на нецелевой околотематический трафик, а автоматические стратегии назначения ставок обучались без учета реальной маржинальности корзины.
+            </p>
+            <p>
+              Ключевая цель проекта: перестроить архитектуру Google Ads и Meta Ads, связать рекламные аккаунты со сквозной аналитикой и добиться управляемого масштабирования при сохранении строгих показателей целевой рентабельности инвестиций в рекламу (ROAS).
+            </p>
+          </div>
+
+          <!-- Parameters / Chips (Matching Screenshot: B2B, SaaS, DACH) -->
+          <div class="case-meta-chips-row">
+            <div class="meta-chip-box">
+              <span class="meta-chip-label">Индустрия</span>
+              <span class="meta-chip-val">Retail / E-Commerce</span>
+            </div>
+            <div class="meta-chip-box">
+              <span class="meta-chip-label">Рынок</span>
+              <span class="meta-chip-val">Германия (DACH)</span>
+            </div>
+            <div class="meta-chip-box">
+              <span class="meta-chip-label">Инструменты</span>
+              <span class="meta-chip-val">Google Ads &amp; Meta Ads</span>
+            </div>
+            <div class="meta-chip-box">
+              <span class="meta-chip-label">Аналитика</span>
+              <span class="meta-chip-val">GA4 &amp; Server-Side GTM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Distinctive Quote Box (Matching Screenshot) -->
+      <section class="case-quote-section" aria-label="Отзыв клиента">
+        <div class="container case-narrow-container">
+          <blockquote class="case-quote-card">
+            <div class="quote-text">
+              «Благодаря перестройке кампаний и переходу на алгоритмы Smart Bidding мы не просто снизили стоимость привлечения клиентов, но и впервые получили прозрачную сквозную аналитику от клика до чека. Результаты превзошли прогнозы уже во втором квартале работы.»
+            </div>
+            <footer class="quote-author-footer">
+              <span class="quote-brand-logo">REWE</span>
+              <div class="quote-author-info">
+                <span class="author-name">Маркус Вебер</span>
+                <span class="author-title">Руководитель направления Digital Marketing &amp; E-Commerce</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- Section 3: 4 Big Metrics Grid (Matching Screenshot: Erfolge 2022-2024) -->
+      <section class="case-metrics-section" aria-label="Результаты сотрудничества">
+        <div class="container case-narrow-container">
+          <h2 class="case-metrics-heading">Результаты сотрудничества за 12 месяцев</h2>
+          
+          <div class="case-metrics-2x2-grid">
+            
+            <div class="metric-big-card">
+              <span class="metric-big-num">+300%</span>
+              <span class="metric-big-label">Рост окупаемости инвестиций (ROAS)</span>
+            </div>
+
+            <div class="metric-big-card">
+              <span class="metric-big-num">-33.5%</span>
+              <span class="metric-big-label">Снижение стоимости целевого действия (CPA)</span>
+            </div>
+
+            <div class="metric-big-card">
+              <span class="metric-big-num">+1 350%</span>
+              <span class="metric-big-label">Прирост покупок через Google Shopping</span>
+            </div>
+
+            <div class="metric-big-card">
+              <span class="metric-big-num">+576%</span>
+              <span class="metric-big-label">Рост новых уникальных покупателей</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Zielsetzung & Herangehensweise (Цели и подход) -->
+      <section class="case-content-section" aria-label="Стратегия и подход">
+        <div class="container case-narrow-container">
+          <h2 class="case-section-h2">Цели и выбранная стратегия</h2>
+          <div class="case-prose">
+            <p>
+              Вместо попыток удержать позиции по всем возможным поисковым запросам была выстроена кластерная структура кампаний с разделением на высокомаржинальные категории, регулярные товары и сезонные промо-акции.
+            </p>
+            <p>
+              Каждая кампания получила персональные целевые рамки CPA/ROAS, а алгоритмы Smart Bidding были переведены на оптимизацию по ценности конверсий (Value-Based Bidding) с передачей данных о повторных заказах.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Maßnahmen & Zusammenarbeit (Инструменты, меры и процесс) -->
+      <section class="case-measures-section" aria-label="Реализованные меры">
+        <div class="container">
+          <div class="measures-grid">
+            
+            <!-- Left Side: Visual Collage of Campaign Steps -->
+            <div class="measures-gallery-col">
+              <div class="gallery-tiles-grid">
+                <div class="gallery-tile-item">
+                  <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80" alt="Аналитика данных" class="tile-img">
+                </div>
+                <div class="gallery-tile-item">
+                  <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Настройка рекламы" class="tile-img">
+                </div>
+                <div class="gallery-tile-item">
+                  <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Командная работа" class="tile-img">
+                </div>
+                <div class="gallery-tile-item">
+                  <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80" alt="UI и прототипы" class="tile-img">
+                </div>
+                <div class="gallery-tile-item">
+                  <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Товарные каталоги" class="tile-img">
+                </div>
+                <div class="gallery-tile-item">
+                  <img src="https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=600&q=80" alt="Продажи и кассы" class="tile-img">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side: Detailed List of Actions -->
+            <div class="measures-content-col">
+              <h2 class="measures-heading">Реализованные меры и процесс</h2>
+              
+              <ul class="measures-list">
+                <li class="measures-list-item">
+                  <strong>Глубокий аудит и чистка семантического ядра:</strong> исключение неэффективных широких соответствий и настройка сотен кросс-минус-слов для исключения внутренней конкуренции.
+                </li>
+                <li class="measures-list-item">
+                  <strong>Оптимизация товарных фидов в Merchant Center:</strong> кастомные лейблы по маржинальности и оборачиваемости, оптимизированные заголовки с поисковыми ключами.
+                </li>
+                <li class="measures-list-item">
+                  <strong>Переход на Value-Based Bidding:</strong> обучение ИИ-алгоритмов Google на фактической выручке и LTV клиента, а не просто на сырых кликах.
+                </li>
+                <li class="measures-list-item">
+                  <strong>Ретаргетинг и lookalike-аудитории в Meta Ads:</strong> динамический ремаркетинг брошенных корзин и вовлекающие видео-креативы в Instagram Reels.
+                </li>
+                <li class="measures-list-item">
+                  <strong>Серверный трекинг GA4 и GTM:</strong> обход блокировок трекеров в браузерах через Server-Side GTM с точностью учета конверсий более 98%.
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Ergebnisse mit Graph (Результаты с графиком) -->
+      <section class="case-graph-section" aria-label="Динамика результатов">
+        <div class="container">
+          <div class="graph-showcase-grid">
+            
+            <div class="graph-text-col">
+              <h2 class="case-section-h2">Динамика и результаты</h2>
+              <div class="case-prose">
+                <p>
+                  В течение первых двух месяцев после перезапуска структуры кампаний конверсионная точность стабилизировалась, что позволило системе обучиться без скачков CPA.
+                </p>
+                <p>
+                  К четвертому месяцу окупаемость ROAS выросла втрое, а доля нецелевых запросов сократилась до минимума. Это обеспечило возможность масштабирования рекламного бюджета на 280% без падения эффективности.
+                </p>
+              </div>
+            </div>
+
+            <!-- Clean SVG Growth Chart (Matching Screenshot Graph) -->
+            <div class="graph-visual-col">
+              <div class="chart-card-box">
+                <div class="chart-header">
+                  <span class="chart-title">Динамика ROAS и окупаемости (2023 - 2024)</span>
+                  <span class="chart-badge">+300% к базовому периоду</span>
+                </div>
+                <div class="chart-svg-wrapper">
+                  <svg viewBox="0 0 540 220" class="performance-chart-svg" preserveAspectRatio="none">
+                    <!-- Grid Lines -->
+                    <line x1="40" y1="30" x2="520" y2="30" stroke="#f1f3f9" stroke-width="1.5"/>
+                    <line x1="40" y1="80" x2="520" y2="80" stroke="#f1f3f9" stroke-width="1.5"/>
+                    <line x1="40" y1="130" x2="520" y2="130" stroke="#f1f3f9" stroke-width="1.5"/>
+                    <line x1="40" y1="180" x2="520" y2="180" stroke="#e2e8f0" stroke-width="2"/>
+
+                    <!-- Gradient fill under curve -->
+                    <defs>
+                      <linearGradient id="chartGlow" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
+                        <stop offset="100%" stop-color="#10b981" stop-opacity="0.0"/>
+                      </linearGradient>
+                    </defs>
+
+                    <!-- Area under curve -->
+                    <polygon points="40,180 50,175 90,170 130,165 170,160 210,145 250,140 290,110 330,105 370,75 410,65 450,45 490,40 520,35 520,180" fill="url(#chartGlow)" />
+
+                    <!-- Upward Green Performance Curve -->
+                    <polyline 
+                      fill="none" 
+                      stroke="#10b981" 
+                      stroke-width="3.5" 
+                      stroke-linecap="round" 
+                      stroke-linejoin="round"
+                      points="40,180 50,175 90,170 130,165 170,160 210,145 250,140 290,110 330,105 370,75 410,65 450,45 490,40 520,35"
+                    />
+
+                    <!-- Data dots -->
+                    <circle cx="210" cy="145" r="5" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+                    <circle cx="370" cy="75" r="5" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+                    <circle cx="520" cy="35" r="6" fill="#10b981" stroke="#ffffff" stroke-width="2.5"/>
+                  </svg>
+                </div>
+                <div class="chart-timeline-labels">
+                  <span>Старт (Q1)</span>
+                  <span>Аудит &amp; Оптимизация (Q2)</span>
+                  <span>Smart Bidding (Q3)</span>
+                  <span>Масштабирование (Q4)</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Learnings (Ключевые инсайты с фиолетовыми цифрами) -->
+      <section class="case-learnings-section" aria-label="Ключевые выводы">
+        <div class="container case-narrow-container">
+          <h2 class="case-section-h2">Ключевые инсайты проекта</h2>
+
+          <div class="learnings-list">
+            
+            <div class="learning-item">
+              <span class="learning-number">1</span>
+              <p class="learning-text">
+                Оптимизация фидов данных в Google Merchant Center дает более сильный импульс для алгоритмов Google, чем простая смена ставок вручную.
+              </p>
+            </div>
+
+            <div class="learning-item">
+              <span class="learning-number">2</span>
+              <p class="learning-text">
+                Переход на оптимизацию по реальной ценности покупок (Value-Based Bidding) защищает бюджет от привлечения клиентов с низким чеком и стимулирует продажи маржинальных товаров.
+              </p>
+            </div>
+
+            <div class="learning-item">
+              <span class="learning-number">3</span>
+              <p class="learning-text">
+                Связка Meta Ads и Google Ads с общим серверным трекингом исключает каннибализацию каналов и позволяет выстроить бесшовную омниканальную воронку.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Contact Form Block (Matching Screenshot) -->
+      <section class="case-contact-block" aria-label="Связаться для консультации">
+        <div class="container case-form-outer">
+          
+          <div class="modal-card-container inline-form-card">
+            
+            <!-- Left Column: Lilac/Periwinkle Sidebar with Contacts -->
+            <div class="modal-sidebar-info">
+              <div class="avatars-row" aria-label="Эксперты">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+              </div>
+
+              <!-- Contact Details (Phone, WhatsApp, Telegram) -->
+              <ul class="sidebar-feature-list sidebar-contact-list" aria-label="Прямые контакты">
+                <li class="sidebar-feature-item">
+                  <a href="tel:+4917612345678" class="sidebar-contact-link">
+                    <span class="feature-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                      </svg>
+                    </span>
+                    <span class="feature-label">
+                      <span class="contact-channel-name">Телефон:</span>
+                      <span class="contact-channel-val">+49 176 1234 5678</span>
+                    </span>
+                  </a>
+                </li>
+                <li class="sidebar-feature-item">
+                  <a href="https://wa.me/4917612345678" target="_blank" rel="noopener noreferrer" class="sidebar-contact-link">
+                    <span class="feature-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                      </svg>
+                    </span>
+                    <span class="feature-label">
+                      <span class="contact-channel-name">WhatsApp:</span>
+                      <span class="contact-channel-val">+49 176 1234 5678</span>
+                    </span>
+                  </a>
+                </li>
+                <li class="sidebar-feature-item">
+                  <a href="https://t.me/adsvision" target="_blank" rel="noopener noreferrer" class="sidebar-contact-link">
+                    <span class="feature-icon" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                      </svg>
+                    </span>
+                    <span class="feature-label">
+                      <span class="contact-channel-name">Telegram:</span>
+                      <span class="contact-channel-val">@adsvision</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+
+              <!-- Description Text -->
+              <p class="sidebar-info-text">
+                При вопросах по интернет-маркетингу, окупаемости рекламы и масштабированию я с удовольствием проконсультирую и предложу оптимальную стратегию.
+              </p>
+            </div>
+
+            <!-- Right Column: Interactive Form -->
+            <div class="modal-form-content">
+              <h3 class="form-main-heading">Обсудить ваш проект</h3>
+              <p class="form-sub-heading">Заполните поля ниже, и я свяжусь с вами в течение рабочего дня.</p>
+
+              <form class="project-form inline-contact-form" novalidate>
+                <div class="form-grid-2">
+                  <div class="form-field-group">
+                    <label for="case-lead-name" class="field-label">Имя <span class="req">*</span></label>
+                    <div class="input-icon-wrapper">
+                      <span class="input-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                          <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                      </span>
+                      <input type="text" id="case-lead-name" name="name" class="form-input" placeholder="Ваше имя" required autocomplete="name">
+                    </div>
+                  </div>
+
+                  <div class="form-field-group">
+                    <label for="case-lead-company" class="field-label">Компания / Сайт</label>
+                    <div class="input-icon-wrapper">
+                      <span class="input-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                      </span>
+                      <input type="text" id="case-lead-company" name="company" class="form-input" placeholder="Название компании или URL" autocomplete="organization">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-field-group">
+                    <label for="case-lead-email" class="field-label">E-Mail <span class="req">*</span></label>
+                    <div class="input-icon-wrapper">
+                      <span class="input-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                          <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                      </span>
+                      <input type="email" id="case-lead-email" name="email" class="form-input" placeholder="email@company.com" required autocomplete="email">
+                    </div>
+                  </div>
+
+                  <div class="form-field-group">
+                    <label for="case-lead-phone" class="field-label">Телефон</label>
+                    <div class="input-icon-wrapper">
+                      <span class="input-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                      </span>
+                      <input type="tel" id="case-lead-phone" name="phone" class="form-input" placeholder="+49 152 ..." autocomplete="tel">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-field-group">
+                  <label for="case-lead-msg" class="field-label">Сообщение</label>
+                  <textarea id="case-lead-msg" name="message" class="form-textarea" placeholder="Чем я могу помочь? Опишите ваш проект или задачи..." rows="3"></textarea>
+                </div>
+
+                <div class="form-checkbox-group">
+                  <input type="checkbox" id="inline-privacy" name="privacy" class="form-checkbox" required>
+                  <label for="inline-privacy" class="checkbox-label">
+                    Я согласен на обработку данных в соответствии с политикой конфиденциальности *
+                  </label>
+                </div>
+                <span class="field-error-msg privacy-error" aria-live="polite"></span>
+
+                <!-- Honeypot anti-spam field -->
+                <input type="text" name="website_hp" style="display:none !important;" tabindex="-1" autocomplete="off">
+
+                <div class="form-submit-row">
+                  <button type="submit" class="btn-primary-pill btn-submit-form">Отправить заявку</button>
+                </div>
+
+                <div class="form-feedback-success" role="status" hidden>
+                  <div class="feedback-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </div>
+                  <div class="feedback-text">
+                    <strong>Спасибо! Ваша заявка успешно отправлена.</strong>
+                    <p>Я свяжусь с вами в течение рабочего дня для обсуждения деталей проекта.</p>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section 9: Weitere Referenzen (Другие кейсы) -->
+      <section class="case-more-references" aria-label="Другие проекты">
+        <div class="container">
+          <h2 class="more-ref-heading">Другие кейсы</h2>
+
+          <div class="more-ref-grid">
+            
+            <article class="more-ref-card">
+              <div class="ref-card-thumb">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Кейс Paramount+" class="ref-thumb-img">
+              </div>
+              <div class="ref-card-body">
+                <span class="ref-badge-brand">Paramount+</span>
+                <h3 class="ref-card-title">Оптимизация воронки подписок и снижение стоимости регистрации на 42%</h3>
+                <a href="portfolio.html" class="ref-card-link">Смотреть кейс ↗</a>
+              </div>
+            </article>
+
+            <article class="more-ref-card">
+              <div class="ref-card-thumb">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80" alt="Кейс Volkswagen FS" class="ref-thumb-img">
+              </div>
+              <div class="ref-card-body">
+                <span class="ref-badge-brand">Volkswagen FS</span>
+                <h3 class="ref-card-title">Сквозная веб-аналитика и рост конверсий лизинга в 2.8 раза</h3>
+                <a href="portfolio.html" class="ref-card-link">Смотреть кейс ↗</a>
+              </div>
+            </article>
+
+            <article class="more-ref-card">
+              <div class="ref-card-thumb">
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Кейс OBI" class="ref-thumb-img">
+              </div>
+              <div class="ref-card-body">
+                <span class="ref-badge-brand">OBI</span>
+                <h3 class="ref-card-title">Google Shopping и рост онлайн-выручки гипермаркетов на 220%</h3>
+                <a href="portfolio.html" class="ref-card-link">Смотреть кейс ↗</a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="more-ref-cta-center">
+            <a href="portfolio.html" class="btn-primary-pill">Все кейсы в портфолио</a>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- Site Footer (Matching Screenshot Bottom Footer Bar) -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-services-row">
+        <a href="index.html#services" class="chip-tag">Google Ads ↗</a>
+        <a href="index.html#services" class="chip-tag">Meta Ads ↗</a>
+        <a href="index.html#services" class="chip-tag">GA4 &amp; GTM ↗</a>
+        <a href="index.html#services" class="chip-tag">Performance Max ↗</a>
+        <a href="index.html#services" class="chip-tag">Аудит рекламы ↗</a>
+      </div>
+      <div class="footer-bottom-bar">
+        <div class="footer-brand">
+          <span class="footer-logo">adsvision</span>
+          <span class="footer-copy">© 2026. Специалист по Google Ads &amp; Meta Ads</span>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Главная</a>
+          <a href="portfolio.html">Кейсы</a>
+          <a href="#privacy">Конфиденциальность</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div id="contact-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-heading" hidden>
+    <div class="modal-dialog-wrapper">
+      <button type="button" class="modal-close-btn" aria-label="Закрыть окно">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-card-container">
+        <div class="modal-sidebar-info">
+          <div class="avatars-row" aria-label="Эксперты по трафику">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+          </div>
+
+          <!-- Contact Details (Phone, WhatsApp, Telegram) -->
+          <ul class="sidebar-feature-list sidebar-contact-list" aria-label="Прямые контакты">
+            <li class="sidebar-feature-item">
+              <a href="tel:+4917612345678" class="sidebar-contact-link">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span class="feature-label">
+                  <span class="contact-channel-name">Телефон:</span>
+                  <span class="contact-channel-val">+49 176 1234 5678</span>
+                </span>
+              </a>
+            </li>
+            <li class="sidebar-feature-item">
+              <a href="https://wa.me/4917612345678" target="_blank" rel="noopener noreferrer" class="sidebar-contact-link">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                </span>
+                <span class="feature-label">
+                  <span class="contact-channel-name">WhatsApp:</span>
+                  <span class="contact-channel-val">+49 176 1234 5678</span>
+                </span>
+              </a>
+            </li>
+            <li class="sidebar-feature-item">
+              <a href="https://t.me/adsvision" target="_blank" rel="noopener noreferrer" class="sidebar-contact-link">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </span>
+                <span class="feature-label">
+                  <span class="contact-channel-name">Telegram:</span>
+                  <span class="contact-channel-val">@adsvision</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <!-- Description Text -->
+          <p class="sidebar-info-text">
+            При вопросах по интернет-маркетингу, окупаемости рекламы и масштабированию я с удовольствием проконсультирую и предложу оптимальную стратегию.
+          </p>
+        </div>
+
+        <div class="modal-form-content">
+          <h2 id="modal-heading" class="form-main-heading">Обсудить проект</h2>
+          <p class="form-sub-heading">Заполните поля ниже, и я свяжусь с вами в течение рабочего дня.</p>
+          <form id="project-contact-form" class="project-form" novalidate>
+            <div class="form-grid-2">
+              <div class="form-field-group">
+                <label for="lead-name" class="field-label">Имя <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </span>
+                  <input type="text" id="lead-name" name="name" class="form-input" placeholder="Ваше имя" required>
+                </div>
+                <span class="field-error-msg" aria-live="polite"></span>
+              </div>
+              <div class="form-field-group">
+                <label for="lead-company" class="field-label">Компания / Сайт</label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    </svg>
+                  </span>
+                  <input type="text" id="lead-company" name="company" class="form-input" placeholder="Название компании или URL">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field-group">
+                <label for="lead-email" class="field-label">E-Mail <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <input type="email" id="lead-email" name="email" class="form-input" placeholder="email@company.com" required>
+                </div>
+                <span class="field-error-msg" aria-live="polite"></span>
+              </div>
+              <div class="form-field-group">
+                <label for="lead-phone" class="field-label">Телефон</label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </span>
+                  <input type="tel" id="lead-phone" name="phone" class="form-input" placeholder="+49 152 ...">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field-group">
+              <label for="lead-message" class="field-label">Сообщение</label>
+              <textarea id="lead-message" name="message" class="form-textarea" placeholder="Чем я могу помочь? Опишите ваш проект, текущие каналы трафика или задачи..." rows="4"></textarea>
+            </div>
+
+            <div class="form-checkbox-group">
+              <input type="checkbox" id="lead-privacy" name="privacy" class="form-checkbox" required>
+              <label for="lead-privacy" class="checkbox-label">
+                Я согласен на обработку данных в соответствии с политикой конфиденциальности *
+              </label>
+            </div>
+            <span class="field-error-msg privacy-error" aria-live="polite"></span>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-primary-pill btn-submit-form">
+                <span>Отправить заявку</span>
+              </button>
+            </div>
+
+            <div class="form-feedback-success" role="status" hidden>
+              <div class="feedback-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <div class="feedback-text">
+                <strong>Спасибо! Ваша заявка успешно отправлена.</strong>
+                <p>Я свяжусь с вами в течение рабочего дня для обсуждения деталей проекта.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

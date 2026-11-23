@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио и кейсы — Специалист по Google Ads & Meta Ads</title>
+  <meta name="description" content="Реальные результаты и разобранные кейсы по Google Ads, Meta Ads и веб-аналитике для бизнеса.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .portfolio-page-header {
+      padding-top: 140px;
+      padding-bottom: 48px;
+      background: radial-gradient(110% 60% at 50% 0%, var(--color-bg-hero-glow) 0%, rgba(255, 255, 255, 0.9) 60%, var(--color-bg-base) 100%);
+    }
+    .portfolio-title {
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+    .portfolio-subtitle {
+      font-size: 1.2rem;
+      color: var(--color-text-secondary);
+      max-width: 680px;
+      line-height: 1.5;
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 36px;
+      margin-top: 48px;
+      margin-bottom: 96px;
+    }
+    .portfolio-card {
+      background: #ffffff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+    }
+    .portfolio-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0,0,0,0.08);
+    }
+    .card-thumb-wrap {
+      width: 100%;
+      height: 220px;
+      position: relative;
+      overflow: hidden;
+      background: #f1f3f9;
+    }
+    .card-thumb-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .card-metric-pill {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: #156265;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .card-tags {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .card-tag {
+      background: var(--color-chip-bg);
+      color: var(--color-chip-text);
+      padding: 4px 10px;
+      border-radius: 9999px;
+      font-size: 0.775rem;
+      font-weight: 600;
+    }
+    .card-heading {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 12px;
+    }
+    .card-desc {
+      font-size: 0.95rem;
+      color: var(--color-text-secondary);
+      line-height: 1.5;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .back-home-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--color-text-secondary);
+      font-weight: 600;
+      margin-bottom: 24px;
+      transition: color var(--transition-fast);
+    }
+    .back-home-link:hover {
+      color: var(--color-text-primary);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Pill Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="На главную">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+            <path d="M12 12 2.1 12.5"></path>
+            <path d="m16 8-4 4"></path>
+          </svg>
+        </span>
+        <span class="brand-name">adsvision</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основное меню">
+        <ul class="nav-list">
+          <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+          <li><a href="portfolio.html" class="nav-link" style="color: var(--color-text-primary); font-weight: 700;">Портфолио</a></li>
+          <li><a href="index.html#approach" class="nav-link">Подход</a></li>
+          <li><a href="index.html#experience" class="nav-link">Опыт</a></li>
+          <li><a href="index.html#reviews" class="nav-link">Отзывы</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#contact" class="btn-primary-pill">Обсудить проект</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="portfolio-page-header">
+      <div class="container">
+        <a href="index.html" class="back-home-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          Вернуться на главную
+        </a>
+        <h1 class="portfolio-title">Кейсы и результаты кампаний</h1>
+        <p class="portfolio-subtitle">
+          Реальные примеры работы с Google Ads, Meta Ads и веб-аналитикой: от аудита до масштабирования и окупаемого роста.
+        </p>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid">
+          
+          <!-- Case 1: REWE Retail Case -->
+          <article class="portfolio-card">
+            <div class="card-thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="Кейс REWE" class="card-thumb-img">
+              <span class="card-metric-pill">+300% ROAS</span>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="card-tag">Google Ads</span>
+                <span class="card-tag">Retail / E-com</span>
+              </div>
+              <h2 class="card-heading">REWE: перестройка структуры кампаний и рост окупаемости</h2>
+              <p class="card-desc">
+                Внедрение Smart Bidding, оптимизация фидов данных и очистка поисковых запросов дали прирост целевой видимости и троекратный рост ROAS.
+              </p>
+              <a href="case-study.html" class="case-portfolio-link">
+                <span>Смотреть кейс</span>
+                <span class="link-circle-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 2: Meta Ads Lead Gen -->
+          <article class="portfolio-card">
+            <div class="card-thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Кейс B2B Lead Gen" class="card-thumb-img">
+              <span class="card-metric-pill">-42% стоимость лида</span>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="card-tag">Meta Ads</span>
+                <span class="card-tag">B2B Услуги</span>
+              </div>
+              <h2 class="card-heading">B2B SaaS: масштабирование квалифицированных заявок</h2>
+              <p class="card-desc">
+                Запуск воронки в Instagram и Facebook с динамическими креативами и лид-формами с глубокой квалификацией через CRM.
+              </p>
+              <a href="index.html#contact" class="case-portfolio-link">
+                <span>Обсудить похожий проект</span>
+                <span class="link-circle-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 3: Google Performance Max + GA4 -->
+          <article class="portfolio-card">
+            <div class="card-thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Кейс GA4 и аналитика" class="card-thumb-img">
+              <span class="card-metric-pill">+180% конверсий</span>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="card-tag">GA4 &amp; GTM</span>
+                <span class="card-tag">Performance Max</span>
+              </div>
+              <h2 class="card-heading">Интернет-магазин: сквозная аналитика и PMax кампании</h2>
+              <p class="card-desc">
+                Настройка серверного GTM, трекинга ценности заказов и запуск Performance Max позволили системе обучаться на реальной маржинальности.
+              </p>
+              <a href="index.html#contact" class="case-portfolio-link">
+                <span>Обсудить похожий проект</span>
+                <span class="link-circle-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

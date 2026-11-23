@@ -1,0 +1,3 @@
+{"timestamp":"20.11.2026 15:47:12","name":"Иван Петров","email":"ivan@test.de","phone":"+49 152 123456","company":"E-Com Test GmbH","message":"Тестовое сообщение из контактной формы Laragon","ip":"::1","mail_sent":true}
+{"timestamp":"20.11.2026 15:48:29","name":"Максим Ковалев","email":"maxim@dach-logistics.de","phone":"+49 176 99887766","company":"DACH Logistics GmbH","message":"Тестовая отправка через браузер в Laragon","ip":"::1","mail_sent":true}
+{"timestamp":"20.11.2026 15:59:39","name":"Test User","email":"test@example.com","phone":"","company":"","message":"","ip":"::1","mail_sent":true}
