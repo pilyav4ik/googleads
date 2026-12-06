@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initHeaderScroll();
   initSmoothScroll();
+  initHorizontalServicesScroll();
   initHorizontalCasesScroll();
   initContactModal();
   initFaqAccordion();
@@ -603,4 +604,185 @@ function initHeroParallax() {
     item.currentY = item.targetY;
     item.img.style.transform = `translate3d(0, ${item.currentY.toFixed(2)}px, 0)`;
   });
+}
+
+
+/**
+ * Horizontal Sticky Scroll & Interactive Filter for Services Section
+ */
+function initHorizontalServicesScroll() {
+  const section = document.querySelector('.horizontal-services-section');
+  const track = document.getElementById('services-track');
+  const viewport = document.querySelector('.services-track-viewport');
+  const progressFill = document.getElementById('services-progress-fill');
+  const activeNumEl = document.getElementById('active-service-num');
+  const totalNumEl = document.getElementById('total-service-num');
+  const dotsContainer = document.getElementById('services-dots');
+  const filterBtns = document.querySelectorAll('.service-filter-btn');
+  const prevBtn = document.getElementById('services-prev-btn');
+  const nextBtn = document.getElementById('services-next-btn');
+
+  if (!section || !track || !viewport) return;
+
+  const allCards = Array.from(track.querySelectorAll('.service-slide-card'));
+  let visibleCards = allCards;
+  let currentIndex = 0;
+  let ticking = false;
+
+  function pad2(num) {
+    return num < 10 ? `0${num}` : `${num}`;
+  }
+
+  function renderDots() {
+    if (!dotsContainer) return;
+    dotsContainer.innerHTML = '';
+    visibleCards.forEach((_, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = idx === currentIndex ? 'dot-btn active' : 'dot-btn';
+      btn.setAttribute('data-target', String(idx));
+      btn.setAttribute('aria-label', `Услуга ${idx + 1}`);
+      btn.addEventListener('click', () => scrollToServiceIndex(idx));
+      dotsContainer.appendChild(btn);
+    });
+  }
+
+  function scrollToServiceIndex(targetIndex) {
+    const count = visibleCards.length;
+    if (count === 0) return;
+    const clamped = Math.max(0, Math.min(count - 1, targetIndex));
+
+    if (window.innerWidth <= 992) {
+      const targetCard = visibleCards[clamped];
+      if (targetCard) {
+        targetCard.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      }
+      currentIndex = clamped;
+      updateIndicators(clamped, count > 1 ? clamped / (count - 1) : 1);
+      return;
+    }
+
+    const sectionTop = section.offsetTop;
+    const sectionHeight = section.offsetHeight;
+    const windowHeight = window.innerHeight;
+    const maxScrollDistance = Math.max(1, sectionHeight - windowHeight);
+    const ratio = count > 1 ? clamped / (count - 1) : 0;
+
+    window.scrollTo({
+      top: sectionTop + ratio * maxScrollDistance,
+      behavior: 'smooth'
+    });
+  }
+
+  function updateIndicators(activeIdx, progress) {
+    const count = visibleCards.length;
+    if (totalNumEl) totalNumEl.textContent = pad2(count);
+    if (activeNumEl) activeNumEl.textContent = pad2(Math.min(count, activeIdx + 1));
+
+    if (progressFill) {
+      const fillPercentage = count <= 1 ? 100 : Math.max(10, progress * 100);
+      progressFill.style.width = `${fillPercentage}%`;
+    }
+
+    if (dotsContainer) {
+      const dotBtns = dotsContainer.querySelectorAll('.dot-btn');
+      dotBtns.forEach((dot, idx) => {
+        dot.classList.toggle('active', idx === activeIdx);
+      });
+    }
+  }
+
+  function updateServicesScroll() {
+    const count = visibleCards.length;
+    if (window.innerWidth <= 992) {
+      track.style.transform = '';
+      updateIndicators(currentIndex, count > 1 ? currentIndex / (count - 1) : 1);
+      ticking = false;
+      return;
+    }
+
+    const sectionTop = section.offsetTop;
+    const sectionHeight = section.offsetHeight;
+    const windowHeight = window.innerHeight;
+
+    const maxScrollDistance = Math.max(1, sectionHeight - windowHeight);
+    const currentScrollDistance = window.scrollY - sectionTop;
+    const progress = Math.max(0, Math.min(1, currentScrollDistance / maxScrollDistance));
+
+    const maxTranslate = Math.max(0, track.scrollWidth - viewport.clientWidth + 96);
+    const targetTranslateX = progress * maxTranslate;
+
+    track.style.transform = `translate3d(${-targetTranslateX}px, 0, 0)`;
+
+    const activeIdx = count <= 1 ? 0 : Math.min(count - 1, Math.floor(progress * count));
+    currentIndex = activeIdx;
+    updateIndicators(activeIdx, progress);
+
+    ticking = false;
+  }
+
+  // Filter buttons
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-filter') || 'all';
+
+      filterBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      visibleCards = allCards.filter((card) => {
+        const matches = filter === 'all' || card.getAttribute('data-category') === filter;
+        card.classList.toggle('is-hidden', !matches);
+        return matches;
+      });
+
+      currentIndex = 0;
+      renderDots();
+
+      if (window.innerWidth > 992) {
+        const sectionTop = section.offsetTop;
+        if (window.scrollY > sectionTop && window.scrollY < sectionTop + section.offsetHeight) {
+          window.scrollTo({ top: sectionTop, behavior: 'smooth' });
+        }
+      } else {
+        viewport.scrollTo({ left: 0, behavior: 'smooth' });
+      }
+
+      updateServicesScroll();
+    });
+  });
+
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => scrollToServiceIndex(currentIndex - 1));
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => scrollToServiceIndex(currentIndex + 1));
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateServicesScroll);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    updateServicesScroll();
+  }, { passive: true });
+
+  track.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+      e.preventDefault();
+      scrollToServiceIndex(currentIndex + 1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      scrollToServiceIndex(currentIndex - 1);
+    }
+  });
+
+  renderDots();
+  updateServicesScroll();
 }
