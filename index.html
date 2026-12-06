@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=1.2">
 </head>
 <body>
 
@@ -207,6 +207,268 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <!-- Services Horizontal Showcase Section (Between Cases & Experience) -->
+    <section id="services" class="horizontal-services-section" aria-label="Услуги по настройке и ведению рекламы">
+      <div class="services-scroll-container">
+        <div class="services-sticky-window">
+          
+          <!-- Top Bar: Heading, Interactive Filter Pills & Progress -->
+          <div class="container services-top-bar">
+            <div class="services-header-left">
+              <span class="section-tag-pill">Услуги</span>
+              <h2 class="services-main-heading">Направления и форматы работы</h2>
+            </div>
+
+            <div class="services-controls-right">
+              <div class="services-filter-group" role="tablist" aria-label="Фильтр услуг по платформам">
+                <button type="button" class="service-filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Все (7)</button>
+                <button type="button" class="service-filter-btn" data-filter="google" role="tab" aria-selected="false">Google Ads</button>
+                <button type="button" class="service-filter-btn" data-filter="meta" role="tab" aria-selected="false">Meta Ads</button>
+                <button type="button" class="service-filter-btn" data-filter="analytics-ai" role="tab" aria-selected="false">Аналитика &amp; AI</button>
+              </div>
+
+              <div class="services-progress-wrap" aria-hidden="true">
+                <span class="progress-counter"><span id="active-service-num">01</span> / <span id="total-service-num">07</span></span>
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill" id="services-progress-fill"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width Horizontal Track Viewport -->
+          <div class="services-track-viewport">
+            <div class="services-horizontal-track" id="services-track" tabindex="0" role="region" aria-label="Карусель услуг: используйте колесо мыши, фильтр или стрелки клавиатуры">
+              
+              <!-- Service 1: Google Ads Search -->
+              <article class="service-slide-card" data-category="google" data-index="1">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-google">Google Ads</span>
+                    <span class="service-num-badge">01</span>
+                  </div>
+
+                  <h3 class="service-card-title">Google Ads Search</h3>
+                  <p class="service-card-desc">
+                    Поисковые кампании на горячий спрос: точная кластеризация запросов по интентам, минус-слова с первого дня, расширения и контроль стоимости лида.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Семантика и структура по интентам</li>
+                    <li>Кросс-минусация и защита бюджета</li>
+                    <li>Расширения и A/B тесты объявлений</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=google-ads-search" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Service 2: Google Ads Performance Max -->
+              <article class="service-slide-card" data-category="google" data-index="2">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-google">Google Ads</span>
+                    <span class="service-num-badge">02</span>
+                  </div>
+
+                  <h3 class="service-card-title">Google Ads Performance Max</h3>
+                  <p class="service-card-desc">
+                    Масштабирование заявок и продаж через все площадки Google (Поиск, YouTube, Gmail, Карты, Discovery) на базе чистых сигналов конверсий и аудиторий.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Группы объектов под разные сегменты</li>
+                    <li>Сигналы аудиторий и Customer Match</li>
+                    <li>Исключение бренд-трафика и мусорных плейсментов</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=performance-max" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Service 3: Google Ads Shopping -->
+              <article class="service-slide-card" data-category="google" data-index="3">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-google">Google Ads</span>
+                    <span class="service-num-badge">03</span>
+                  </div>
+
+                  <h3 class="service-card-title">Google Ads Shopping</h3>
+                  <p class="service-card-desc">
+                    Товарная реклама для интернет-магазинов: настройка Google Merchant Center, оптимизация фида и сегментация товаров по маржинальности и спросу.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Настройка и модерация Merchant Center</li>
+                    <li>Оптимизация заголовков и атрибутов фида</li>
+                    <li>Разделение кампаний по марже и ROAS</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=google-shopping" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Service 4: Аудит & Аналитика -->
+              <article class="service-slide-card" data-category="analytics-ai" data-index="4">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-analytics">Аналитика</span>
+                    <span class="service-num-badge">04</span>
+                  </div>
+
+                  <h3 class="service-card-title">Аудит &amp; Аналитика</h3>
+                  <p class="service-card-desc">
+                    Разбор действующих рекламных аккаунтов, поиск точек слива бюджета и настройка достоверного трекинга в GA4, GTM и Server-Side.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Аудит структуры, ставок и поисковых запросов</li>
+                    <li>Настройка GA4, GTM и Enhanced Conversions</li>
+                    <li>План исправлений с приоритетами на 30 дней</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=audit-analytics" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Service 5: Facebook Ads -->
+              <article class="service-slide-card" data-category="meta" data-index="5">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-meta">Meta Ads</span>
+                    <span class="service-num-badge">05</span>
+                  </div>
+
+                  <h3 class="service-card-title">Facebook Ads</h3>
+                  <p class="service-card-desc">
+                    Таргетированная реклама для B2B, услуг и e-commerce: системное тестирование связок, сегментация аудиторий, лид-формы и ретаргетинг.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Meta Pixel и Conversions API (CAPI)</li>
+                    <li>Лид-формы, трафик на сайт и квизы</li>
+                    <li>Ретаргетинг и Lookalike-аудитории</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=facebook-ads" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Service 6: Instagram Ads -->
+              <article class="service-slide-card" data-category="meta" data-index="6">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-meta">Meta Ads</span>
+                    <span class="service-num-badge">06</span>
+                  </div>
+
+                  <h3 class="service-card-title">Instagram Ads</h3>
+                  <p class="service-card-desc">
+                    Реклама в Reels, Stories и ленте Instagram с фокусом на удержание внимания, вовлечение целевой аудитории и снижение стоимости заявки.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Адаптация форматов под Reels и Stories</li>
+                    <li>ТЗ и тестирование визуальных креативов</li>
+                    <li>Воронки на лиды, Direct и каталог</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=instagram-ads" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Service 7: ChatGPT Ads -->
+              <article class="service-slide-card" data-category="analytics-ai" data-index="7">
+                <div class="service-card-inner">
+                  <div class="service-card-head">
+                    <span class="service-platform-badge badge-ai">AI Search</span>
+                    <span class="service-num-badge">07</span>
+                  </div>
+
+                  <h3 class="service-card-title">ChatGPT Ads</h3>
+                  <p class="service-card-desc">
+                    Подготовка, запуск и тестирование рекламных размещений в AI-поиске и диалоговых ответах для привлечения целевого спроса нового формата.
+                  </p>
+
+                  <ul class="service-scope-list">
+                    <li>Разработка релевантных AI-офферов</li>
+                    <li>Интеграция с аналитикой и UTM-разметкой</li>
+                    <li>Тест гипотез и оценка стоимости привлечения</li>
+                  </ul>
+
+                  <div class="service-card-footer">
+                    <a href="service.html?service=chatgpt-ads" class="service-detail-link">
+                      <span>Подробнее об услуге</span>
+                      <span class="p-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- Bottom Navigation: Prev/Next Arrows, Dots & Scroll Hint -->
+          <div class="container services-bottom-nav">
+            <div class="services-nav-controls">
+              <button type="button" class="service-arrow-btn" id="services-prev-btn" aria-label="Предыдущая услуга">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <div class="services-slider-dots" id="services-dots" aria-label="Индикаторы услуг">
+                <button type="button" class="dot-btn active" data-target="0" aria-label="Услуга 1"></button>
+                <button type="button" class="dot-btn" data-target="1" aria-label="Услуга 2"></button>
+                <button type="button" class="dot-btn" data-target="2" aria-label="Услуга 3"></button>
+                <button type="button" class="dot-btn" data-target="3" aria-label="Услуга 4"></button>
+                <button type="button" class="dot-btn" data-target="4" aria-label="Услуга 5"></button>
+                <button type="button" class="dot-btn" data-target="5" aria-label="Услуга 6"></button>
+                <button type="button" class="dot-btn" data-target="6" aria-label="Услуга 7"></button>
+              </div>
+              <button type="button" class="service-arrow-btn" id="services-next-btn" aria-label="Следующая услуга">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+            <span class="scroll-instruction-hint">Листайте вниз, нажимайте стрелки или фильтруйте услуги</span>
+          </div>
+
+        </div>
       </div>
     </section>
 
@@ -1132,6 +1394,6 @@
   </div>
   </main>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=1.2"></script>
 </body>
 </html>

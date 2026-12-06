@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги по Google Ads, Meta Ads и аналитике | adsvision</title>
+  <meta name="description" content="Подробное описание услуг по настройке и ведению Google Ads, Performance Max, Shopping, Facebook Ads, Instagram Ads, ChatGPT Ads и сквозной аналитике.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css?v=1.2">
+</head>
+<body>
+
+  <!-- Floating Pill Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="На главную">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+            <path d="M12 12 2.1 12.5"></path>
+            <path d="m16 8-4 4"></path>
+          </svg>
+        </span>
+        <span class="brand-name">adsvision</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основное меню">
+        <ul class="nav-list">
+          <li><a href="index.html#services" class="nav-link">Услуги</a></li>
+          <li><a href="index.html#cases" class="nav-link">Кейсы</a></li>
+          <li><a href="index.html#experience" class="nav-link">Опыт</a></li>
+          <li><a href="index.html#projects-showcase" class="nav-link">Проекты</a></li>
+          <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+          <li><a href="index.html#contact" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-primary-pill btn-open-modal" data-modal="contact-modal">Обсудить проект</button>
+        <button type="button" class="mobile-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <nav aria-label="Мобильное меню">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html#services" class="mobile-nav-link">Услуги</a></li>
+          <li><a href="index.html#cases" class="mobile-nav-link">Кейсы</a></li>
+          <li><a href="index.html#experience" class="mobile-nav-link">Опыт</a></li>
+          <li><a href="index.html#projects-showcase" class="mobile-nav-link">Проекты</a></li>
+          <li><a href="index.html#faq" class="mobile-nav-link">FAQ</a></li>
+          <li><a href="index.html#contact" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+          <button type="button" class="btn-primary-pill btn-full btn-open-modal" data-modal="contact-modal">Обсудить проект</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="service-page-main">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="service-breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html#services">Услуги</a>
+        <span aria-hidden="true">/</span>
+        <span id="service-breadcrumb-current">Google Ads Search</span>
+      </nav>
+
+      <!-- Service Switcher Pills -->
+      <div class="service-switcher-bar" role="navigation" aria-label="Выбор услуги">
+        <a href="service.html?service=google-ads-search" class="service-switch-pill" data-slug="google-ads-search">Google Ads Search</a>
+        <a href="service.html?service=performance-max" class="service-switch-pill" data-slug="performance-max">Performance Max</a>
+        <a href="service.html?service=google-shopping" class="service-switch-pill" data-slug="google-shopping">Google Ads Shopping</a>
+        <a href="service.html?service=audit-analytics" class="service-switch-pill" data-slug="audit-analytics">Аудит &amp; Аналитика</a>
+        <a href="service.html?service=facebook-ads" class="service-switch-pill" data-slug="facebook-ads">Facebook Ads</a>
+        <a href="service.html?service=instagram-ads" class="service-switch-pill" data-slug="instagram-ads">Instagram Ads</a>
+        <a href="service.html?service=chatgpt-ads" class="service-switch-pill" data-slug="chatgpt-ads">ChatGPT Ads</a>
+      </div>
+
+      <!-- Hero Summary Card -->
+      <section class="service-detail-hero" aria-labelledby="service-detail-title">
+        <span id="service-detail-badge" class="service-platform-badge badge-google">Google Ads</span>
+        <h1 id="service-detail-title" class="service-detail-title">Google Ads Search</h1>
+        <p id="service-detail-lead" class="service-detail-lead">
+          Поисковые кампании на горячий спрос: точная кластеризация запросов по интентам, минус-слова с первого дня, расширения и контроль стоимости лида.
+        </p>
+
+        <div class="service-detail-actions">
+          <button type="button" class="btn-primary-pill btn-open-modal" data-modal="contact-modal">Обсудить проект</button>
+          <a href="index.html#services" class="case-portfolio-link">
+            <span class="link-label">Все услуги</span>
+            <span class="link-circle-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Two-Column Detailed Scope -->
+      <section class="service-detail-grid" aria-label="Состав и требования услуги">
+        <div class="service-info-card">
+          <h2>Что входит в работу</h2>
+          <ul id="service-included-list" class="service-detail-list"></ul>
+        </div>
+
+        <div class="service-info-card">
+          <h2>Для каких задач и что потребуется</h2>
+          <ul id="service-fit-list" class="service-detail-list"></ul>
+        </div>
+      </section>
+
+      <!-- 3-Step Workflow -->
+      <section class="service-workflow-card" aria-label="Этапы запуска и оптимизации">
+        <h2>Как выстраивается работа</h2>
+        <div id="service-workflow-steps" class="workflow-steps-grid"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom-row">
+      <p class="footer-copy">© 2026 adsvision. Независимый специалист по Google Ads &amp; Meta Ads (DACH / EU).</p>
+      <div class="footer-links">
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#cases">Кейсы</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact Modal Window -->
+  <div id="contact-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-heading" hidden>
+    <div class="modal-dialog-wrapper">
+      <button type="button" class="modal-close-btn" aria-label="Закрыть окно">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-card-container">
+        <div class="modal-sidebar-info">
+          <div class="avatars-row" aria-label="Эксперты по трафику">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&h=120&q=80" alt="Специалист" class="avatar-img">
+          </div>
+
+          <ul class="sidebar-feature-list sidebar-contact-list" aria-label="Прямые контакты">
+            <li class="sidebar-feature-item">
+              <a href="tel:+4917612345678" class="sidebar-contact-link">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span class="feature-label">
+                  <span class="contact-channel-name">Телефон:</span>
+                  <span class="contact-channel-val">+49 176 1234 5678</span>
+                </span>
+              </a>
+            </li>
+            <li class="sidebar-feature-item">
+              <a href="https://wa.me/4917612345678" target="_blank" rel="noopener noreferrer" class="sidebar-contact-link">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                </span>
+                <span class="feature-label">
+                  <span class="contact-channel-name">WhatsApp:</span>
+                  <span class="contact-channel-val">+49 176 1234 5678</span>
+                </span>
+              </a>
+            </li>
+            <li class="sidebar-feature-item">
+              <a href="https://t.me/adsvision" target="_blank" rel="noopener noreferrer" class="sidebar-contact-link">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </span>
+                <span class="feature-label">
+                  <span class="contact-channel-name">Telegram:</span>
+                  <span class="contact-channel-val">@adsvision</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <p class="sidebar-info-text">
+            При вопросах по интернет-маркетингу, окупаемости рекламы и масштабированию я с удовольствием проконсультирую и предложу оптимальную стратегию.
+          </p>
+        </div>
+
+        <div class="modal-form-content">
+          <h2 id="modal-heading" class="form-main-heading">Обсудить проект</h2>
+          <p class="form-sub-heading">Заполните поля ниже, и я свяжусь с вами в течение рабочего дня.</p>
+
+          <form id="project-contact-form" class="project-form" novalidate>
+            <div style="display:none;" aria-hidden="true">
+              <input type="text" name="website_hp" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field-group">
+                <label for="lead-name" class="field-label">Имя <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </span>
+                  <input type="text" id="lead-name" name="name" class="form-input" placeholder="Ваше имя" required>
+                </div>
+                <span class="field-error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field-group">
+                <label for="lead-company" class="field-label">Компания / Сайт</label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    </svg>
+                  </span>
+                  <input type="text" id="lead-company" name="company" class="form-input" placeholder="Название компании или URL">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-field-group">
+                <label for="lead-email" class="field-label">E-Mail <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <input type="email" id="lead-email" name="email" class="form-input" placeholder="email@company.com" required>
+                </div>
+                <span class="field-error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field-group">
+                <label for="lead-phone" class="field-label">Телефон</label>
+                <div class="input-icon-wrapper">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </span>
+                  <input type="tel" id="lead-phone" name="phone" class="form-input" placeholder="+49 152 ...">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-field-group">
+              <label for="lead-message" class="field-label">Сообщение</label>
+              <textarea id="lead-message" name="message" class="form-input form-textarea" rows="4" placeholder="Чем я могу помочь? Опишите ваш проект, текущие каналы трафика или задачи..."></textarea>
+            </div>
+
+            <div class="form-privacy-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="lead-privacy" name="privacy" class="form-checkbox" required>
+                <span class="checkbox-text">Я согласен на обработку данных в соответствии с <a href="#privacy" class="privacy-link">политикой конфиденциальности</a> <span class="req">*</span></span>
+              </label>
+              <span class="field-error-msg privacy-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-submit-form">
+                <span>Отправить заявку</span>
+              </button>
+            </div>
+
+            <div id="form-success-feedback" class="form-feedback-success" hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <p>Спасибо! Заявка отправлена. Я свяжусь с вами в ближайшее время.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      const SERVICES = {
+        'google-ads-search': {
+          badge: 'Google Ads',
+          badgeClass: 'badge-google',
+          title: 'Google Ads Search',
+          lead: 'Поисковые кампании на горячий спрос: точная кластеризация запросов по интентам, минус-слова с первого дня, расширения и контроль стоимости лида.',
+          included: [
+            'Сбор и чистка семантики: разделение транзакционных, коммерческих и информационных интентов.',
+            'Проектирование структуры аккаунта по направлениям бизнеса и маржинальности услуг или товаров.',
+            'Проработка минус-слов и списков исключений на уровне кампаний и всего аккаунта.',
+            'Написание релевантных адаптивных поисковых объявлений (RSA) и настройка всех расширений.',
+            'Настройка отслеживания конверсий (звонки, формы, покупки) и передача ценности в Google Ads.',
+            'Регулярная чистка поисковых запросов, корректировка ставок и тестирование посадочных страниц.'
+          ],
+          fit: [
+            'Подходит для B2B, локальных услуг, клиник, консалтинга, недвижимости и интернет-магазинов с выраженным спросом в поиске.',
+            'Потребуется доступ к сайту, Google Ads и Google Tag Manager или аналитике.',
+            'При отсутствии настроенного трекинга сначала выстраивается корректная фиксация заявок и звонков.',
+            'Результат оценивается по стоимости целевого обращения (CPA) и доле рекламных расходов.'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Бриф и аудит', desc: 'Разбор продукта, экономики, конкурентов в выдаче DACH или EU и проверка текущего трекинга.' },
+            { num: 'Этап 02', title: 'Сборка и запуск', desc: 'Семантика, минус-слова, объявления, расширения и проверка передачи всех конверсий.' },
+            { num: 'Этап 03', title: 'Оптимизация', desc: 'Еженедельная чистка трафика, управление ставками Smart Bidding и масштабирование рабочих связок.' }
+          ]
+        },
+        'performance-max': {
+          badge: 'Google Ads',
+          badgeClass: 'badge-google',
+          title: 'Google Ads Performance Max',
+          lead: 'Масштабирование заявок и продаж через все площадки Google (Поиск, YouTube, Gmail, Карты, Discovery, Shopping) на базе чистых сигналов конверсий.',
+          included: [
+            'Аудит качества данных о конверсиях: без точных сигналов PMax тратит бюджет на нецелевые показы.',
+            'Сегментация кампаний и групп объектов по категориям товаров, марже или ключевым услугам.',
+            'Подготовка сигналов аудиторий, пользовательских сегментов по URL и ключевым запросам, Customer Match.',
+            'Исключение брендовых запросов (через бренд-листы или минус-слова на уровне аккаунта) для честной оценки инкрементальности.',
+            'Контроль и исключение неэффективных плейсментов в приложениях и на посторонних сайтах.'
+          ],
+          fit: [
+            'Эффективен, когда в аккаунте уже накоплена статистика конверсий и настроена передача ценности.',
+            'Потребуются качественные графические и видеоматериалы, а для e-commerce корректный товарный фид.',
+            'Оптимально работает в связке со стандартным Search и Shopping как канал дополнительного охвата.'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Проверка сигналов', desc: 'Оценка готовности конверсий, Enhanced Conversions и настройка ценности лидов или заказов.' },
+            { num: 'Этап 02', title: 'Архитектура групп', desc: 'Сборка групп объектов, текстов, креативов и аудиторных сигналов под конкретные сегменты.' },
+            { num: 'Этап 03', title: 'Контроль долей', desc: 'Анализ распределения бюджета между Поиском, Shopping и медийной сетью через скрипты и отчеты.' }
+          ]
+        },
+        'google-shopping': {
+          badge: 'Google Ads',
+          badgeClass: 'badge-google',
+          title: 'Google Ads Shopping',
+          lead: 'Товарная реклама для интернет-магазинов: настройка Google Merchant Center, оптимизация фида и сегментация товаров по маржинальности и спросу.',
+          included: [
+            'Настройка и прохождение модерации Google Merchant Center без блокировок за несоответствие цен или политики.',
+            'Оптимизация товарного фида: доработка заголовков, описаний, категорий Google и пользовательских меток (custom labels).',
+            'Сегментация Standard Shopping и PMax по маржинальности, цене, наличию и текущему спросу.',
+            'Минусация нецелевых и информационных запросов в Standard Shopping.',
+            'Мониторинг отклоненных позиций и конкурентоспособности цен.'
+          ],
+          fit: [
+            'Для интернет-магазинов на Shopify, WooCommerce, Shopware, Magento и кастомных CMS.',
+            'Потребуется выгрузка XML/CSV фида или API-интеграция с Merchant Center.',
+            'Критически важна передача точного дохода (value и currency) по каждой транзакции.'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Merchant Center и фид', desc: 'Проверка сайта на требования Google, подключение фида и исправление ошибок атрибутов.' },
+            { num: 'Этап 02', title: 'Разметка и структура', desc: 'Разделение ассортимента по марже и приоритетам с помощью custom labels.' },
+            { num: 'Этап 03', title: 'Управление ROAS', desc: 'Отключение убыточных SKU, работа со ставками и масштабирование лидеров продаж.' }
+          ]
+        },
+        'audit-analytics': {
+          badge: 'Аналитика',
+          badgeClass: 'badge-analytics',
+          title: 'Аудит & Аналитика',
+          lead: 'Разбор действующих рекламных аккаунтов, поиск точек слива бюджета и настройка достоверного трекинга в GA4, GTM и Server-Side.',
+          included: [
+            'Полный аудит Google Ads и Meta Ads: структура, настройки гео и языков, стратегии ставок, поисковые запросы.',
+            'Настройка Google Tag Manager, Google Analytics 4 (GA4), Consent Mode v2 для соответствия требованиям GDPR в Европе.',
+            'Внедрение Enhanced Conversions и серверного трекинга (Server-Side GTM) для снижения потерь данных.',
+            'Связка рекламных кабинетов с CRM для отслеживания реальных продаж, а не только отправок форм.',
+            'Подробный документ с найденными ошибками и пошаговым планом исправлений.'
+          ],
+          fit: [
+            'Нужен перед масштабированием бюджета или если текущая реклама не приносит ожидаемой окупаемости.',
+            'Потребуется гостевой доступ к рекламным аккаунтам, GA4, GTM и CMS сайта.',
+            'Отдельно закрывает требования европейского законодательства (Consent Mode v2).'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Сбор данных', desc: 'Анализ текущих кампаний, тегов, событий и расхождений между CRM и рекламными кабинетами.' },
+            { num: 'Этап 02', title: 'Настройка трекинга', desc: 'Внедрение корректных событий, Enhanced Conversions, CAPI и Consent Mode v2.' },
+            { num: 'Этап 03', title: 'Отчет и внедрение', desc: 'Презентация аудита с приоритетами: что остановить немедленно и как перестроить кампании.' }
+          ]
+        },
+        'facebook-ads': {
+          badge: 'Meta Ads',
+          badgeClass: 'badge-meta',
+          title: 'Facebook Ads',
+          lead: 'Таргетированная реклама для B2B, услуг и e-commerce: системное тестирование связок, сегментация аудиторий, лид-формы и ретаргетинг.',
+          included: [
+            'Настройка Business Manager, верификация домена, установка Meta Pixel и Conversions API (CAPI).',
+            'Разработка матрицы гипотез: тестирование разных углов подачи, офферов и посадочных решений.',
+            'Настройка кампаний на лидогенерацию (лид-формы с квалификацией, квизы, конверсии на сайте) и продажи.',
+            'Выстраивание ретаргетинга по посетителям сайта, вовлеченным пользователям и клиентским базам.',
+            'Контроль частоты показов, выгорания связок и качества входящих заявок.'
+          ],
+          fit: [
+            'Подходит для бизнеса с понятным предложением, когда нужно сформировать спрос или снизить цену лида.',
+            'Потребуются доступы к Meta Business Manager, странице бренда и сайту для настройки CAPI.',
+            'Рекомендуется иметь базовый набор фото/видео материалов или готовность к их подготовке по ТЗ.'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Техническая база', desc: 'Проверка пикселя, CAPI, событий конверсий и подготовка рекламных аккаунтов.' },
+            { num: 'Этап 02', title: 'Тест связок', desc: 'Запуск 3-5 гипотез с четким распределением бюджета для поиска рабочих креативов и аудиторий.' },
+            { num: 'Этап 03', title: 'Масштабирование', desc: 'Отключение слабых объявлений, обновление креативов и рост бюджета на целевой CPA.' }
+          ]
+        },
+        'instagram-ads': {
+          badge: 'Meta Ads',
+          badgeClass: 'badge-meta',
+          title: 'Instagram Ads',
+          lead: 'Реклама в Reels, Stories и ленте Instagram с фокусом на удержание внимания, вовлечение целевой аудитории и снижение стоимости заявки.',
+          included: [
+            'Подготовка технических заданий на статичные, карусельные и видеокреативы специально под форматы 9:16 и 4:5.',
+            'Запуск кампаний в Reels и Stories с быстрым захватом внимания в первые 2-3 секунды.',
+            'Настройка воронок на сайт, лид-формы или переписки в Instagram Direct.',
+            'Тестирование Lookalike-аудиторий и широкого таргетинга с обучением алгоритмов на целевых событиях.',
+            'Еженедельный разбор показателей удержания, CTR и стоимости целевого действия.'
+          ],
+          fit: [
+            'Эффективен для e-commerce, бьюти, медицины, образования, локальных брендов и экспертных услуг.',
+            'Потребуется привязанный бизнес-профиль Instagram и доступы в Meta Business Suite.',
+            'Лучшие результаты достигаются при регулярном обновлении визуальных креативов.'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Анализ и ТЗ', desc: 'Изучение болей аудитории, прошлых креативов и составление ТЗ для продакшена.' },
+            { num: 'Этап 02', title: 'Запуск по форматам', desc: 'Раздельный тест Reels, Stories и ленты для определения самой дешевой точки входа.' },
+            { num: 'Этап 03', title: 'Ротация и рост', desc: 'Системное обновление креативов до выгорания и перераспределение бюджета.' }
+          ]
+        },
+        'chatgpt-ads': {
+          badge: 'AI Search',
+          badgeClass: 'badge-ai',
+          title: 'ChatGPT Ads',
+          lead: 'Подготовка, запуск и тестирование рекламных размещений в AI-поиске и диалоговых ответах для привлечения целевого спроса нового формата.',
+          included: [
+            'Оценка применимости AI-размещений под конкретную нишу, географию и модель монетизации.',
+            'Формулировка точных коммерческих офферов, адаптированных под диалоговые сценарии пользователей.',
+            'Настройка чистой UTM-разметки и отдельных посадочных маршрутов для отслеживания поведения трафика.',
+            'Постановка контролируемого теста с фиксированным бюджетом и понятными критериями оценки.',
+            'Сравнение стоимости привлечения и качества лидов с классическим Google Search.'
+          ],
+          fit: [
+            'Для компаний в B2B, SaaS и услугах, которые хотят первыми занять новый канал AI-поиска с низкой конкуренцией.',
+            'Потребуется готовая посадочная страница с быстрой загрузкой и настроенный трекинг в GA4.',
+            'Рассматривается как экспериментальный канал роста в дополнение к базовой воронке.'
+          ],
+          steps: [
+            { num: 'Этап 01', title: 'Оценка гипотез', desc: 'Подбор коммерческих сценариев, где пользователи решают задачу через AI-поиск.' },
+            { num: 'Этап 02', title: 'Тестовый запуск', desc: 'Подготовка текстов, UTM-меток, посадочных страниц и старт с ограниченным бюджетом.' },
+            { num: 'Этап 03', title: 'Анализ экономики', desc: 'Оценка конверсии, стоимости лида и решение о масштабировании канала.' }
+          ]
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('service');
+      const activeKey = SERVICES[slug] ? slug : 'google-ads-search';
+      const data = SERVICES[activeKey];
+
+      document.title = data.title + ' | adsvision';
+
+      const breadcrumbCurrent = document.getElementById('service-breadcrumb-current');
+      const badgeEl = document.getElementById('service-detail-badge');
+      const titleEl = document.getElementById('service-detail-title');
+      const leadEl = document.getElementById('service-detail-lead');
+      const includedList = document.getElementById('service-included-list');
+      const fitList = document.getElementById('service-fit-list');
+      const stepsWrap = document.getElementById('service-workflow-steps');
+
+      if (breadcrumbCurrent) breadcrumbCurrent.textContent = data.title;
+      if (badgeEl) {
+        badgeEl.textContent = data.badge;
+        badgeEl.className = 'service-platform-badge ' + data.badgeClass;
+      }
+      if (titleEl) titleEl.textContent = data.title;
+      if (leadEl) leadEl.textContent = data.lead;
+
+      if (includedList) {
+        includedList.innerHTML = data.included.map((item) => `<li>${item}</li>`).join('');
+      }
+      if (fitList) {
+        fitList.innerHTML = data.fit.map((item) => `<li>${item}</li>`).join('');
+      }
+      if (stepsWrap) {
+        stepsWrap.innerHTML = data.steps.map((step) => `
+          <div class="workflow-step-item">
+            <span class="workflow-step-num">${step.num}</span>
+            <h3>${step.title}</h3>
+            <p>${step.desc}</p>
+          </div>
+        `).join('');
+      }
+
+      document.querySelectorAll('.service-switch-pill').forEach((pill) => {
+        pill.classList.toggle('is-active', pill.getAttribute('data-slug') === activeKey);
+      });
+    })();
+  </script>
+</body>
+</html>
